@@ -10,7 +10,7 @@ services:
       - ./output:/app/output
       - ./music:/app/music
     environment:
-      - OLLAMA_URL=http://host.docker.internal:11434
-      - OLLAMA_MODEL=llama3
-      - WEEKLY_TOPIC=Peace
-      - VOICE=en-US-AriaNeural
+      - OLLAMA_URL: http://host.docker.internal:11434
+      - OLLAMA_MODEL: llama3
+      - WEEKLY_TOPIC: Peace
+      - VOICE: en-US-AriaNeural
